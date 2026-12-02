@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Sebastian Guzman, an Information Technology student at Florida International University (Class of 2028) pursuing a career in cybersecurity and web development.">
+  <title>Sebastian Guzman | IT &amp; Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="top-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo">Sebastian<span>Guzman</span></a>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="btn-secondary" type="button" aria-label="Switch to dark mode">
+          Dark Mode
+        </button>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu">
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">FIU Information Technology &middot; Class of 2028</p>
+          <h1>Aspiring Cybersecurity Specialist &amp; Web Builder.</h1>
+          <p class="hero-lead">
+            Hi, I’m Sebastian Guzman. I study Information Technology at Florida International University with a focus on cybersecurity, hands-on IT hardware, and building clean, accessible websites from scratch.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="images/profile.jpg"
+            alt="Portrait of Sebastian Guzman wearing a black suit and tie"
+            width="400"
+            height="400">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-card">
+          <p>
+            I am an undergraduate Information Technology major at Florida International University (FIU), graduating in 2028. My primary career goal is to work in cybersecurity, protecting digital systems, networks, and web applications through thoughtful architecture and secure coding habits.
+          </p>
+          <p>
+            I got into web design because I wanted to understand how modern websites are built from the ground up—and having a strong grasp of front-end structure and user input validation is essential for securing the web. Outside of class, I spend my time working on home side projects involving custom PC building and IT hardware troubleshooting, or staying active on the pickleball court.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <p class="section-intro">Web development, programming, and IT hardware capabilities developed through coursework and home projects.</p>
+        <div class="table-wrapper" role="region" aria-label="Technical skills table" tabindex="0">
+          <table class="skills-table">
+            <thead>
+              <tr>
+                <th scope="col">Category</th>
+                <th scope="col">Technology / Skill</th>
+                <th scope="col">Proficiency</th>
+                <th scope="col">Practical Application</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Web Structure</td>
+                <td>HTML5 &amp; Semantic Landmarks</td>
+                <td>Intermediate</td>
+                <td>Accessible page layouts, forms, and SEO metadata</td>
+              </tr>
+              <tr>
+                <td>Web Styling</td>
+                <td>CSS3, Flexbox &amp; CSS Grid</td>
+                <td>Intermediate</td>
+                <td>Mobile-first responsive layouts and custom color themes</td>
+              </tr>
+              <tr>
+                <td>Client-Side Logic</td>
+                <td>JavaScript (ES6+) &amp; DOM</td>
+                <td>Intermediate</td>
+                <td>Dynamic project galleries, JSON parsing, and input validation</td>
+              </tr>
+              <tr>
+                <td>Programming</td>
+                <td>Python &amp; Exception Handling</td>
+                <td>Intermediate</td>
+                <td>Input sanitization, conditional logic, and validation scripts</td>
+              </tr>
+              <tr>
+                <td>IT &amp; Hardware</td>
+                <td>PC Building &amp; Networking Fundamentals</td>
+                <td>Advanced</td>
+                <td>Custom desktop assembly, diagnostics, and home lab setup</td>
+              </tr>
+              <tr>
+                <td>Accessibility &amp; Security</td>
+                <td>WCAG 2.1, ARIA &amp; Safe Input Practices</td>
+                <td>Intermediate</td>
+                <td>Keyboard navigation, screen-reader labels, and client-side validation</td>
+              </tr>
+              <tr>
+                <td>Version Control</td>
+                <td>Git &amp; GitHub Pages</td>
+                <td>Intermediate</td>
+                <td>Repository management, structured commits, and live deployment</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Dynamically Populated via script.js) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <h2>Featured Projects</h2>
+            <p class="section-intro">Dynamically rendered from structured JSON project data.</p>
+          </div>
+          <div class="filter-controls" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="Web Design">Web Design</button>
+            <button type="button" class="filter-btn" data-filter="IT & Security">IT &amp; Security</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- JavaScript injects project cards here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p class="section-intro">Want to connect about IT, cybersecurity, web development, or a game of pickleball? Send a message below.</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-grid">
+            <!-- 1. Text Input -->
+            <div class="form-group">
+              <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                required
+                minlength="2"
+                maxlength="60"
+                pattern="[A-Za-z\s\-']+"
+                placeholder="Jordan Taylor"
+                aria-describedby="name-error">
+              <span id="name-error" class="error-text" aria-live="polite"></span>
+            </div>
+
+            <!-- 2. Email Input -->
+            <div class="form-group">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="jordan@example.com"
+                aria-describedby="email-error">
+              <span id="email-error" class="error-text" aria-live="polite"></span>
+            </div>
+
+            <!-- 3. Dropdown Select -->
+            <div class="form-group">
+              <label for="inquiry-type">Inquiry Topic <span aria-hidden="true">*</span></label>
+              <select id="inquiry-type" name="inquiryType" required aria-describedby="inquiry-error">
+                <option value="">-- Select a topic --</option>
+                <option value="cybersecurity">Cybersecurity / IT Networking</option>
+                <option value="webdev">Web Development Collaboration</option>
+                <option value="hardware">Custom PC / Hardware Build</option>
+                <option value="feedback">Portfolio Feedback</option>
+              </select>
+              <span id="inquiry-error" class="error-text" aria-live="polite"></span>
+            </div>
+
+            <!-- 4. Date Input -->
+            <div class="form-group">
+              <label for="follow-up-date">Preferred Follow-Up Date</label>
+              <input type="date" id="follow-up-date" name="followUpDate">
+            </div>
+          </div>
+
+          <!-- 5. Radio Buttons -->
+          <fieldset class="form-fieldset">
+            <legend>Preferred Contact Method</legend>
+            <div class="radio-group">
